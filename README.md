@@ -1,4 +1,4 @@
 feelingfluent
 =============
  
-A project for furthering the fluency of feeling expression.
+A project for furthering the fluency of feeling expression. :-) 
